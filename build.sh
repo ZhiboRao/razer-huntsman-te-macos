@@ -49,6 +49,10 @@ echo "==> [3/4] 组装 .app / assembling app bundle"
 mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
 cp "$BUILD/RazerMenuBar" "$APP/Contents/MacOS/RazerMenuBar"
 cp "$HERE/Info.plist"    "$APP/Contents/Info.plist"
+# App 图标 / app icon (regenerate with: swift assets/make_logo.swift && iconutil …)
+if [ -f "$HERE/assets/AppIcon.icns" ]; then
+    cp "$HERE/assets/AppIcon.icns" "$APP/Contents/Resources/AppIcon.icns"
+fi
 
 echo "==> [4/4] 代码签名(稳定自签名证书,授权可跨重编持久)/ codesign"
 # 用稳定自签名身份签名,使 TCC"输入监控"授权跨重编持久;不再用 ad-hoc。

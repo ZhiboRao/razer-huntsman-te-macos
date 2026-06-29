@@ -1,4 +1,9 @@
-# RazerMenuBar — Razer Huntsman TE lighting for macOS
+<p align="center">
+  <img src="assets/logo.png" width="160" alt="RazerMenuBar logo">
+</p>
+
+<h1 align="center">RazerMenuBar</h1>
+<p align="center">Razer Huntsman TE lighting for macOS</p>
 
 A tiny native macOS menu‑bar app that drives the per‑key RGB lighting of the
 **Razer Huntsman Tournament Edition** (USB `1532:0243`) on Apple Silicon —
